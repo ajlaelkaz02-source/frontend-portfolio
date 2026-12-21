@@ -1,0 +1,277 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #0b0f14;
+    color: #f1f5f9;
+    line-height: 1.7;
+}
+
+.container {
+    width: 90%;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+/* Navigacija */
+
+header {
+    background-color: #080b10;
+    border-bottom: 1px solid #26313d;
+    padding: 20px 0;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    color: #00e5d4;
+    font-size: 32px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 24px;
+}
+
+nav a {
+    color: #cbd5e1;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+nav a:hover {
+    color: #00e5d4;
+}
+
+/* Pocetna sekcija */
+
+.hero {
+    background: linear-gradient(135deg, #111c26, #080b10);
+    padding: 100px 0;
+}
+
+.subtitle {
+    color: #00e5d4;
+    font-size: 16px;
+    margin-bottom: 12px;
+}
+
+h1 {
+    font-size: 64px;
+    line-height: 1.2;
+    margin-bottom: 24px;
+}
+
+.intro {
+    max-width: 650px;
+    font-size: 19px;
+    margin-bottom: 28px;
+    color: #aebdca;
+}
+
+/* Dugmad */
+
+.button {
+    display: inline-block;
+    padding: 12px 24px;
+    margin: 10px 8px 10px 0;
+    background-color: #00e5d4;
+    color: #080b10;
+    border: 1px solid #00e5d4;
+    border-radius: 6px;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.button:hover {
+    background-color: #00bdb0;
+    border-color: #00bdb0;
+}
+
+.button.secondary {
+    background-color: transparent;
+    color: #00e5d4;
+}
+
+.button.secondary:hover {
+    background-color: #16332f;
+}
+
+a:focus-visible {
+    outline: 2px solid #ffffff;
+    outline-offset: 4px;
+}
+
+/* Sekcije */
+
+section {
+    padding: 65px 0;
+    scroll-margin-top: 20px;
+}
+
+h2 {
+    font-size: 30px;
+    margin-bottom: 26px;
+}
+
+h3 {
+    font-size: 24px;
+    margin-bottom: 12px;
+}
+
+section p {
+    color: #cbd5e1;
+    margin-bottom: 16px;
+}
+
+.hero .subtitle {
+    color: #00e5d4;
+}
+
+/* Tehnologije */
+
+.skills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.skills span {
+    background-color: #14212c;
+    border: 1px solid #28404b;
+    color: #00e5d4;
+    border-radius: 6px;
+    padding: 10px 18px;
+}
+
+/* Projekti */
+
+.project-card {
+    background-color: #111923;
+    border: 1px solid #26313d;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+.project-card img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.project-content {
+    padding: 30px;
+}
+
+.project-content img {
+    border-radius: 8px;
+    margin: 24px 0;
+}
+
+.project-content .project-tech {
+    color: #00e5d4;
+    font-size: 14px;
+}
+
+/* Engleska sekcija i kontakt */
+
+#english {
+    background-color: #111923;
+}
+
+#english h3 {
+    margin-top: 24px;
+}
+
+#contact {
+    text-align: center;
+}
+
+/* Footer */
+
+footer {
+    background-color: #080b10;
+    border-top: 1px solid #26313d;
+    padding: 24px;
+    text-align: center;
+    color: #94a3b8;
+    font-size: 14px;
+}
+
+/* Responzivan dizajn */
+
+@media (max-width: 768px) {
+
+    .navbar {
+        flex-direction: column;
+        gap: 18px;
+    }
+
+    nav {
+        justify-content: center;
+        gap: 14px;
+    }
+
+    .hero {
+        padding: 65px 0;
+    }
+
+    h1 {
+        font-size: 42px;
+    }
+
+    h2 {
+        font-size: 25px;
+    }
+
+    .intro {
+        font-size: 16px;
+    }
+
+    section {
+        padding: 45px 0;
+    }
+
+    .project-content {
+        padding: 20px;
+    }
+}
+
+@media (max-width: 480px) {
+
+    h1 {
+        font-size: 34px;
+    }
+
+    .hero {
+        text-align: center;
+    }
+
+    .button {
+        display: block;
+        margin: 12px 0;
+        text-align: center;
+    }
+
+    .skills span {
+        font-size: 13px;
+        padding: 8px 12px;
+    }
+}
