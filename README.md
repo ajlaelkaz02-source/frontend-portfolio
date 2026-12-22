@@ -39,7 +39,7 @@ Preuzeti repozitorij i otvoriti index.html u web pregledniku.
 
 ## Live demo
 
-[Otvori portfolio](https://ajlaelkaz02-source.github.io/frontend-portfolio/)
+[Otvori portfolio](https://almir-fejzic.github.io/frontend-portfolio/)
 
 ## Buduća unapređenja
 
